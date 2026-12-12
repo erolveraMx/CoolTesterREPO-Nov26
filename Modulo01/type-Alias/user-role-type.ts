@@ -1,0 +1,1 @@
+export type UserRole = "admin" | "user" | "Editor" | "viewer" | "guest"; //Union Type
